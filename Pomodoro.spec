@@ -48,4 +48,7 @@ app = BUNDLE(
     name='Pomodoro.app',
     icon='Cute-Clock.icns',
     bundle_identifier=None,
+    info_plist={
+        'LSUIElement': True,
+    },
 )
